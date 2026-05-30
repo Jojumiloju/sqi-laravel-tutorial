@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Post extends Model
+{
+    protected $fillable = [
+        'title',
+        'body',
+        'user_id',
+        'image'
+    ];
+    // used to interract with migraitons
+    // the table headers are case sensitivie
+}
